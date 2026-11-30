@@ -55,12 +55,12 @@
 RAG chatbot for Telegram and Slack that answers from your own documents and shows its sources. **Java 17 · Spring Boot 3 · Spring AI · Vertex AI Gemini · pgvector · React · TypeScript · Docker**
 Documents (PDF, DOCX, Markdown) are chunked, embedded with Vertex AI and searched in pgvector, and Gemini answers only from what was found, or says it does not know. Every answer carries 👍/👎 buttons in Telegram and Slack, and the ratings are aggregated per source document in a React dashboard (dark and light themes), so you can see which files make answers worse. Signed Slack webhooks, a token-protected admin API and a Docker Compose setup.
 
-### 🧭 [CareerPath AI](https://github.com/SimaKogan/careerpath-ai) · [Live demo](https://careerpath-ai-118e.onrender.com)
+### 🖋️ [Inkwell](https://github.com/SimaKogan/inkwell)
 
-<a href="https://github.com/SimaKogan/careerpath-ai"><img src="assets/projects/careerpath-ai.png" alt="CareerPath AI" width="600"></a>
+<a href="https://github.com/SimaKogan/inkwell"><img src="assets/projects/inkwell.png" alt="Inkwell" width="600"></a>
 
-Career guidance in Hebrew, English and Russian: which professions are fading, which stay solid and which are just emerging. **Java 21 · React 19 · Hybrid RAG (BM25 + trigrams + RRF) · Vertex AI Gemini · Docker**
-A zero-dependency Java 21 backend (virtual threads, plain javac) with a hybrid search index per language. The AI advisor answers only from a knowledge base, cites numbered sources and refuses off-topic questions instead of guessing; Gemini on Vertex AI is optional, with an extractive fallback. Includes an interest quiz with a RIASEC radar, a skills roadmap, comparison and favourites, a full right-to-left Hebrew interface, 47 tests and CI on every push. The live demo runs on a free tier, so the first load can take a minute.
+Catalog with threaded discussions, hybrid semantic search and a handwriting studio that reads and writes in your own hand. **Java 17 · Spring Boot 3 · JWT · PostgreSQL + pgvector · React · TypeScript · FastAPI · OpenCV · Docker**
+Search merges full-text, trigram and vector retrieval with rank fusion, repairs text typed on the wrong keyboard layout (`ghbdtn` → `привет`, `akuo` → `שלום`) and can answer from the hits with numbered citations. The handwriting studio reads photos of handwriting and writes new text in your own letters: you print a sheet, photograph it, and the service corrects the perspective and cuts out your characters (Cyrillic, Latin and Hebrew, laid out right-to-left). Interface in English, Russian and Hebrew with full right-to-left layout, light and dark themes, and a CI pipeline that builds and tests every push.
 
 ### 🛍️ [Aurora Shop](https://github.com/SimaKogan/aurora-shop) · [Live demo](https://simakogan.github.io/aurora-shop/)
 
@@ -116,12 +116,6 @@ Justified rows, a full-screen viewer with swipe and keyboard navigation, tag and
 
 Salesforce app that turns opportunity products into a cart and an emailed receipt. **Apex · Lightning Web Components · Salesforce DX · Jest**
 A service layer and a bulk-safe trigger guard the purchase life cycle, with Apex tests including a 200-record trigger run and bulk adds. A Lightning Web Components UI handles the cart, and user-mode queries respect permissions and field-level security. Ships with permission sets, a Lightning app and demo data.
-
-### 📅 [GroupBoard](https://github.com/SimaKogan/groupboard)
-
-<a href="https://github.com/SimaKogan/groupboard"><img src="assets/projects/groupboard.png" alt="GroupBoard" width="600"></a>
-
-Study groups and weekly schedules with roles, JWT authentication and clash detection. **Java 17 · Spring Boot · React · TypeScript**
 
 ### 🌐 [Portfolio](https://github.com/SimaKogan/portfolio) · [Live site](https://simakogan.github.io/portfolio/)
 
