@@ -117,6 +117,12 @@ Justified rows, a full-screen viewer with swipe and keyboard navigation, tag and
 Salesforce app that turns opportunity products into a cart and an emailed receipt. **Apex · Lightning Web Components · Salesforce DX · Jest**
 A service layer and a bulk-safe trigger guard the purchase life cycle, with Apex tests including a 200-record trigger run and bulk adds. A Lightning Web Components UI handles the cart, and user-mode queries respect permissions and field-level security. Ships with permission sets, a Lightning app and demo data.
 
+### 📅 [GroupBoard](https://github.com/SimaKogan/groupboard)
+
+<a href="https://github.com/SimaKogan/groupboard"><img src="assets/projects/groupboard.png" alt="GroupBoard" width="600"></a>
+
+Study groups and weekly schedules with roles, JWT authentication and clash detection. **Java 17 · Spring Boot · React · TypeScript**
+
 ### 🌐 [Portfolio](https://github.com/SimaKogan/portfolio) · [Live site](https://simakogan.github.io/portfolio/)
 
 <a href="https://github.com/SimaKogan/portfolio"><img src="assets/projects/portfolio.png" alt="Portfolio" width="600"></a>
