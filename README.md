@@ -63,12 +63,12 @@
 RAG chatbot for Telegram and Slack that answers from your own documents and shows its sources. **Java 17 · Spring Boot 3 · Spring AI · Vertex AI Gemini · pgvector · React · TypeScript · Docker**
 Documents (PDF, DOCX, Markdown) are chunked, embedded with Vertex AI and searched in pgvector, and Gemini answers only from what was found, or says it does not know. Every answer carries 👍/👎 buttons in Telegram and Slack, and the ratings are aggregated per source document in a React dashboard (dark and light themes), so you can see which files make answers worse. Signed Slack webhooks, a token-protected admin API and a Docker Compose setup.
 
-### 🖋️ [Inkwell](https://github.com/SimaKogan/inkwell)
+### 📣 [Lenta](https://github.com/SimaKogan/lenta-smm) · [Live demo](https://lenta-smm.onrender.com)
 
-<a href="https://github.com/SimaKogan/inkwell"><img src="assets/projects/inkwell.png" alt="Inkwell" width="600"></a>
+<a href="https://github.com/SimaKogan/lenta-smm"><img src="assets/projects/lenta-smm.png" alt="Lenta" width="600"></a>
 
-Catalog with threaded discussions, hybrid semantic search and a handwriting studio that reads and writes in your own hand. **Java 17 · Spring Boot 3 · JWT · PostgreSQL + pgvector · React · TypeScript · FastAPI · OpenCV · Docker**
-Search merges full-text, trigram and vector retrieval with rank fusion, repairs text typed on the wrong keyboard layout (`ghbdtn` → `привет`, `akuo` → `שלום`) and can answer from the hits with numbered citations. The handwriting studio reads photos of handwriting and writes new text in your own letters: you print a sheet, photograph it, and the service corrects the perspective and cuts out your characters (Cyrillic, Latin and Hebrew, laid out right-to-left). Interface in English, Russian and Hebrew with full right-to-left layout, light and dark themes, and a CI pipeline that builds and tests every push.
+Autonomous SMM studio that replaces a social media agency for a small business. **Python · FastAPI · Vertex AI (Gemini, Imagen) · Meta Graph API · RAG · Docker**
+Describe the business once and Lenta plans the week, writes the posts and captions, generates the images and publishes to Instagram and Facebook through the Meta Graph API, with an autopilot loop that refills the queue by itself. A lead bot answers direct messages strictly from the business's own knowledge base using RAG and hands anything it cannot answer to a human. Content and interface come in English, Russian and Hebrew with a right-to-left layout. Dry-run publishing is the default, webhooks are verified with HMAC, the Graph API call sequence is tested against a mocked transport, and a translation completeness test keeps the three languages in sync.
 
 ### 🛍️ [Aurora Shop](https://github.com/SimaKogan/aurora-shop) · [Live demo](https://simakogan.github.io/aurora-shop/)
 
