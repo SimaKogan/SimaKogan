@@ -77,6 +77,13 @@ Documents (PDF, DOCX, Markdown) are chunked, embedded with Vertex AI and searche
 Career guidance in Hebrew, English and Russian: which professions are fading, which stay solid and which are just emerging. **Java 21 · React 19 · Hybrid RAG (BM25 + trigrams + RRF) · Vertex AI Gemini · Docker**
 A zero-dependency Java 21 backend (virtual threads, plain javac) with a hybrid search index per language. The AI advisor answers only from a knowledge base, cites numbered sources and refuses off-topic questions instead of guessing; Gemini on Vertex AI is optional, with an extractive fallback. Includes an interest quiz with a RIASEC radar, a skills roadmap, comparison and favourites, a full right-to-left Hebrew interface, 47 tests and CI on every push. The live demo runs on a free tier, so the first load can take a minute.
 
+### 🖋️ [Inkwell](https://github.com/SimaKogan/inkwell)
+
+<a href="https://github.com/SimaKogan/inkwell"><img src="assets/projects/inkwell.png" alt="Inkwell" width="600"></a>
+
+Catalog with threaded discussions, hybrid semantic search and a handwriting studio that reads and writes in your own hand. **Java 17 · Spring Boot 3 · JWT · PostgreSQL + pgvector · React · TypeScript · FastAPI · OpenCV · Docker**
+Search merges full-text, trigram and vector retrieval with rank fusion, repairs text typed on the wrong keyboard layout (`ghbdtn` → `привет`, `akuo` → `שלום`) and can answer from the hits with numbered citations. The handwriting studio reads photos of handwriting and writes new text in your own letters: you print a sheet, photograph it, and the service corrects the perspective and cuts out your characters (Cyrillic, Latin and Hebrew, laid out right-to-left). Interface in English, Russian and Hebrew with full right-to-left layout, light and dark themes, and a CI pipeline that builds and tests every push.
+
 ### 📣 [Lenta](https://github.com/SimaKogan/lenta-smm) · [Live demo](https://lenta-smm.onrender.com)
 
 <a href="https://github.com/SimaKogan/lenta-smm"><img src="assets/projects/lenta-smm.png" alt="Lenta" width="600"></a>
