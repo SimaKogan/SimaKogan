@@ -56,6 +56,13 @@
 
 ## Featured projects
 
+### 🎓 [EduRAG](https://github.com/SimaKogan/edu-rag-platform)
+
+<a href="https://github.com/SimaKogan/edu-rag-platform"><img src="assets/projects/edurag.png" alt="EduRAG" width="600"></a>
+
+AI assistant for teachers that drafts education plans, curricula and progress reports from a school's own documents, with source citations. **Python · FastAPI · Vertex AI Gemini · Kafka · Java 21 · Spring Boot 3 · Next.js · TypeScript · Docker**
+Documents (PDF, DOCX, Markdown) are chunked, embedded and searched, and the model answers only from what was found, or refuses; an answer without valid citations is flagged as ungrounded. Only a pseudonym of the student reaches the model, Kafka and the audit log, which a test enforces. Every generation publishes an event to Kafka, and a Spring Boot consumer stores it idempotently with retries and a dead-letter topic, and serves a grounded-rate metric to a live Next.js dashboard. UI in English, Hebrew (right-to-left) and Russian, eval-style tests for non-deterministic behavior, GitHub Actions CI, and a deterministic offline mode for tests alongside Gemini on Vertex AI.
+
 ### 🤖 [RagBot](https://github.com/SimaKogan/ragbot)
 
 <a href="https://github.com/SimaKogan/ragbot"><img src="assets/projects/ragbot.png" alt="RagBot" width="600"></a>
